@@ -1,0 +1,14 @@
+D:\Task\c#\Project_OOP\Project_OOP\bin\Debug\net9.0\Project_OOP.exe
+D:\Task\c#\Project_OOP\Project_OOP\bin\Debug\net9.0\Project_OOP.deps.json
+D:\Task\c#\Project_OOP\Project_OOP\bin\Debug\net9.0\Project_OOP.runtimeconfig.json
+D:\Task\c#\Project_OOP\Project_OOP\bin\Debug\net9.0\Project_OOP.dll
+D:\Task\c#\Project_OOP\Project_OOP\bin\Debug\net9.0\Project_OOP.pdb
+D:\Task\c#\Project_OOP\Project_OOP\obj\Debug\net9.0\Project_OOP.GeneratedMSBuildEditorConfig.editorconfig
+D:\Task\c#\Project_OOP\Project_OOP\obj\Debug\net9.0\Project_OOP.AssemblyInfoInputs.cache
+D:\Task\c#\Project_OOP\Project_OOP\obj\Debug\net9.0\Project_OOP.AssemblyInfo.cs
+D:\Task\c#\Project_OOP\Project_OOP\obj\Debug\net9.0\Project_OOP.csproj.CoreCompileInputs.cache
+D:\Task\c#\Project_OOP\Project_OOP\obj\Debug\net9.0\Project_OOP.dll
+D:\Task\c#\Project_OOP\Project_OOP\obj\Debug\net9.0\refint\Project_OOP.dll
+D:\Task\c#\Project_OOP\Project_OOP\obj\Debug\net9.0\Project_OOP.pdb
+D:\Task\c#\Project_OOP\Project_OOP\obj\Debug\net9.0\Project_OOP.genruntimeconfig.cache
+D:\Task\c#\Project_OOP\Project_OOP\obj\Debug\net9.0\ref\Project_OOP.dll
